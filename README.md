@@ -1,38 +1,83 @@
+<div align="center">
+
 # HumanStyle
 
-A writing and quality skill that makes AI output read like careful human work: specific, plain, and written for a real reader.
+**Help your AI assistant write clearly, like a careful person would.**
 
-HumanStyle is a single Markdown file. It is built as a Claude skill, and the same instructions work in ChatGPT, Gemini, Copilot, or any tool that accepts custom instructions.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Format: Markdown](https://img.shields.io/badge/Format-Markdown-lightgrey.svg)
+![Works with: Claude, ChatGPT, Gemini and more](https://img.shields.io/badge/Works%20with-Claude%20%7C%20ChatGPT%20%7C%20Gemini%20%7C%20more-green.svg)
 
-## What it changes
+[Quick start](#quick-start) · [Examples](#see-the-difference) · [Installation](#installation) · [How to use it](#how-to-use-it) · [FAQ](#faq)
 
-**Without it**
+</div>
 
-> I hope this email finds you well. I wanted to reach out to touch base regarding the project timeline. Please let me know if you have any questions!
+---
 
-**With it**
+## What is HumanStyle?
 
-> Hi Priya, the design review slipped to Thursday, so the handoff will land on the 14th, not the 11th. Can your team still start QA that week? If not, tell me by Wednesday and I'll rework the schedule.
+AI assistants often write text that is long, vague, and full of the same phrases. HumanStyle is a set of writing instructions that asks them to do better: get to the point, use real details, and write for the person who will read it.
 
-These examples illustrate the target style. Actual output depends on the model and on the details you give it.
+It is one text file, [SKILL.md](SKILL.md). You add it to your AI tool once. There is nothing to program.
 
-## What it covers
+> **New to "skills"?** A skill is a file of instructions that an AI assistant follows when doing a task. Claude supports skills directly. In other tools, you copy the text into the settings.
 
-- **Core principles:** write for a specific reader, be concrete, lead with the point, never invent facts.
-- **Patterns to avoid:** stock openers, inflated vocabulary, reflexive three-item lists, empty hedging, canned warmth.
-- **Format guidance:** emails, articles, reports, academic writing, slide decks, Word and PDF files, code, explanations, and image briefs.
-- **A quality checklist** the assistant runs before delivering.
-- **Honesty rules** on provenance and AI disclosure.
+## See the difference
 
-## What it is not
+| Instead of this | HumanStyle aims for this |
+| --- | --- |
+| "In today's fast-paced digital landscape, it is crucial for businesses to leverage innovative solutions to streamline their operations." | "Our invoicing took three people two days every month. After switching to automated matching, it takes one person about three hours." |
+| "I hope this email finds you well. I wanted to reach out to touch base regarding the project timeline." | "Hi Priya, the design review slipped to Thursday, so the handoff will land on the 14th, not the 11th." |
+| Slide title: "Market Overview" | Slide title: "Three competitors hold 70% of the market; the mid-tier is open" |
 
-HumanStyle is **not an AI-detector bypass**. It makes no claim that output will pass or fail any detector. It does not strip watermarks or content credentials, and it will not have the assistant state that no AI was used when AI was used. If your school, employer, publisher, or client requires you to disclose AI assistance, that still applies.
+These are illustrations with made-up details. Your results depend on the AI model you use and the information you give it.
+
+## What you get
+
+| Feature | What it means for you |
+| --- | --- |
+| **Reader-first writing** | The text fits who will read it and what they need to do. |
+| **No filler** | Fewer stock openings, buzzwords, and repeated summaries. |
+| **No made-up facts** | The assistant is told to mark missing information instead of inventing it. |
+| **Your voice** | Share a sample of your writing and ask it to match the style. |
+| **Format guidance** | Emails, articles, reports, academic writing, slides, documents, code, explanations, and image briefs. |
+| **Final checklist** | The assistant reviews its work before handing it over. |
+
+## Quick start
+
+**The fastest way to try it, in any AI chat tool:**
+
+1. Open [SKILL.md](SKILL.md).
+2. Copy the [compact version](SKILL.md#compact-version-for-tight-instruction-limits) near the bottom.
+3. Paste it at the start of a new chat, followed by your request.
+
+To keep it switched on, follow the steps for your tool below.
 
 ## Installation
 
-### Claude Code
+Click your tool to see the steps.
 
-Clone the repository into your personal skills folder.
+<details>
+<summary><strong>Claude (website and desktop app)</strong></summary>
+
+<br>
+
+1. [Download the ZIP file](https://github.com/Varun072006/humanstyle/archive/refs/heads/main.zip) and unzip it.
+2. Rename the folder to `humanstyle`.
+3. Compress that folder into a new ZIP file.
+4. In Claude, open **Customize > Skills** and upload the new ZIP.
+5. Turn the skill on.
+
+Menu names and plan requirements can change. If you can't find the option, check Anthropic's help pages on skills.
+
+</details>
+
+<details>
+<summary><strong>Claude Code</strong></summary>
+
+<br>
+
+You need [Git](https://git-scm.com/downloads) installed. Run the command for your computer.
 
 macOS or Linux:
 
@@ -46,80 +91,123 @@ Windows (PowerShell):
 git clone https://github.com/Varun072006/humanstyle.git "$HOME\.claude\skills\humanstyle"
 ```
 
-To use it in one project only, clone into `.claude/skills/humanstyle` inside that project instead.
+Then start a new session.
 
-Start a new session after installing. To update later, run `git pull` inside the folder.
+- **One project only:** clone into `.claude/skills/humanstyle` inside that project.
+- **Update later:** run `git pull` inside the `humanstyle` folder.
 
-### Claude (web and desktop apps)
+</details>
 
-1. On this page, click **Code > Download ZIP**, then unzip it.
-2. Rename the folder to `humanstyle` and compress it into a new ZIP. `SKILL.md` should be inside the `humanstyle` folder.
-3. In Claude, open **Customize > Skills** and upload the ZIP.
-4. Turn the skill on.
+<details>
+<summary><strong>ChatGPT</strong></summary>
 
-Menu names and plan requirements can change. If you can't find the option, check Anthropic's help pages on skills.
+<br>
 
-### ChatGPT
+**Simple setup**
 
-- **Custom instructions:** go to **Settings > Personalization > Custom instructions** and paste the [compact version](SKILL.md#compact-version-for-tight-instruction-limits).
-- **Custom GPT:** the full text is too long for the Instructions box. Paste Sections 1, 2, 3, and 6 of [SKILL.md](SKILL.md) there, and upload the whole file under Knowledge.
+1. Go to **Settings > Personalization > Custom instructions**.
+2. Paste the [compact version](SKILL.md#compact-version-for-tight-instruction-limits) and save.
 
-### Gemini
+**Custom GPT**
 
-Create a Gem and paste the contents of [SKILL.md](SKILL.md), without the block between the `---` lines at the top, into its instructions.
+The full file is too long for the Instructions box.
 
-### Copilot, Perplexity, and other tools
+1. Paste Sections 1, 2, 3, and 6 of [SKILL.md](SKILL.md) into **Instructions**.
+2. Upload the whole file under **Knowledge**.
 
-Paste the compact version, or the full file if it fits, into the custom instructions, system prompt, or space instructions field.
+</details>
 
-### API and custom apps
+<details>
+<summary><strong>Gemini</strong></summary>
 
-Put the body of `SKILL.md` in your system prompt. Use the compact version if token cost matters.
+<br>
 
-## Usage
+1. Create a new Gem.
+2. Copy everything in [SKILL.md](SKILL.md) from the `# HumanStyle` heading downward.
+3. Paste it into the Gem's instructions and save.
 
-In Claude, the skill is designed to apply itself when you ask for writing or files that people will read. You can also ask for it directly:
+</details>
 
-```text
-Use humanstyle to rewrite this email so it sounds less robotic.
-```
+<details>
+<summary><strong>Copilot, Perplexity, and other tools</strong></summary>
 
-```text
-Draft a one-page project update for my manager. Here are my notes: ...
-```
+<br>
 
-```text
-Polish this cover letter. Keep my voice and don't add anything I didn't say.
-```
+Find the box called **custom instructions**, **system prompt**, or **space instructions**. Paste the compact version there, or the full file if it fits.
 
-In Claude Code you can also type `/humanstyle`.
+</details>
 
-In other tools, the instructions apply to every conversation where you've added them.
+<details>
+<summary><strong>Developers (API and custom apps)</strong></summary>
 
-### Getting better results
+<br>
 
-- Say who will read it and what you want them to do.
-- Give real details: names, numbers, dates, decisions. The skill asks the assistant to mark gaps, not fill them with invented material.
-- Paste a sample of your own writing if you want it to match your voice.
-- Your explicit instructions override the skill's style defaults.
+Put the body of `SKILL.md` in your system prompt. Use the compact version to save tokens.
 
-## Limitations
+</details>
 
-- This is a set of instructions, not software. Models follow them to different degrees, so read the output before you send it.
-- It cannot verify facts for you. Check names, figures, and citations.
-- The guidance and word list are written for English.
+## How to use it
+
+Ask as you normally would. In Claude, the skill is designed to switch on by itself when you ask for writing or files that people will read. You can also name it:
+
+| You want to | Try saying |
+| --- | --- |
+| Fix an email | "Use humanstyle to make this email sound less robotic." |
+| Write an update | "Draft a one-page project update for my manager. Here are my notes: ..." |
+| Polish a cover letter | "Polish this cover letter. Keep my voice and don't add anything I didn't say." |
+| Improve slides | "Rewrite these slide titles so each one states the main point." |
+
+In Claude Code, you can also type `/humanstyle`.
+
+### Tips for better results
+
+- **Name the reader.** "This is for a client who is not technical."
+- **State the goal.** "I need them to approve the budget by Friday."
+- **Give real details.** Names, numbers, dates, and decisions.
+- **Share a sample** of your own writing if you want it to sound like you.
+- **Say what you want.** Your instructions override the skill's style defaults.
+
+## FAQ
+
+**Do I need to know how to code?**
+No. For Claude and ChatGPT, you only download, copy, and paste.
+
+**Is it free?**
+The skill is free under the MIT License. Your AI tool may have its own costs or plan limits.
+
+**Will it get my text past AI detectors?**
+No promise of that. HumanStyle is built to improve writing quality, not to hide AI use. It does not remove watermarks or content credentials, and it will not have the assistant claim that no AI was used when it was.
+
+**Do I still need to say that I used AI?**
+If your school, employer, publisher, or client requires it, yes.
+
+**Can I trust the facts in the output?**
+Check them. The skill tells the assistant not to invent information, but AI models can still make mistakes.
+
+**Does it work in languages other than English?**
+The guidance and word list are written for English.
+
+**Can I change it?**
+Yes. Edit `SKILL.md` to suit your own style.
+
+## What's in this repository
+
+| File | Purpose |
+| --- | --- |
+| [SKILL.md](SKILL.md) | The skill itself. This is the file your AI tool reads. |
+| [README.md](README.md) | This guide. |
+| [LICENSE](LICENSE) | Terms for using and sharing the project. |
 
 ## Contributing
 
-Issues and pull requests are welcome. Useful contributions include:
+Ideas and fixes are welcome. [Open an issue](https://github.com/Varun072006/humanstyle/issues) or send a pull request with:
 
-- A before-and-after example where the skill helped or failed, with the tool and model you used.
+- A before-and-after example where the skill helped or failed, including the tool and model you used.
 - Guidance for a format that isn't covered yet.
-- Corrections to the installation steps when a platform changes.
+- Updated installation steps when a platform changes.
 
-Please keep changes short and concrete. Remove any private information from examples. Contributions aimed at evading AI detection or removing provenance marks are outside the scope of this project.
+Keep changes short, and remove private information from examples. Contributions aimed at evading AI detection or removing provenance marks are outside the scope of this project.
 
 ## License
 
-Released under the [MIT License](LICENSE).
-# HumanStyle
+Released under the [MIT License](LICENSE). You may use, change, and share it, as long as you keep the copyright and license notice.
