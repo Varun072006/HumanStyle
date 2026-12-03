@@ -122,3 +122,4 @@ Please keep changes short and concrete. Remove any private information from exam
 ## License
 
 Released under the [MIT License](LICENSE).
+# HumanStyle
